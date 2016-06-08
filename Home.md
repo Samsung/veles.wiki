@@ -16,4 +16,4 @@ https://velesnet.ml/jenkins/job/VELES_Python_Veles_Tests/Veles_Machine_Learning_
 
 **Documentation:**
 
-https://velesnet.ml/jenkins/job/VELES_Python_Veles_Tests/Veles_Machine_Learning_Platform_Documentation/
+https://velesnet.ml/jenkins/job/VELES_Python_Veles_Tests/Veles_Machine_Learning_Platform_Documentation/index.html
